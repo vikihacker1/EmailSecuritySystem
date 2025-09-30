@@ -1,0 +1,22 @@
+From: "John Smith" <john.smith@acme-corp.com>
+To: team@company.com
+Date: Mon, 29 Sep 2025 10:30:00 +0000
+Subject: Q3 Budget Review Meeting
+Message-ID: <20250929103000.12345@acme-corp.com>
+Authentication-Results: mx.google.com; dkim=pass; spf=pass; dmarc=pass
+Received: from mail.acme-corp.com (mail.acme-corp.com [192.168.1.10])
+
+Hi Team,
+
+I hope this email finds you well. I wanted to schedule our quarterly budget review meeting for next week.
+
+Please review the attached financial reports and come prepared to discuss:
+- Q3 performance metrics  
+- Budget allocations for Q4
+- Resource planning for next year
+
+The meeting is scheduled for Thursday, October 3rd at 2:00 PM in Conference Room A.
+
+Best regards,
+John Smith
+Finance Director
